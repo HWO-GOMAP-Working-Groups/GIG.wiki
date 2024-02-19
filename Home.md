@@ -1,4 +1,4 @@
-# Welcome to the Galaxy Growth WG Wiki
+# Welcome to the GIG Wiki
 
 ## Team
 
