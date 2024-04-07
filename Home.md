@@ -3,13 +3,13 @@
 ## Team
 
 NASA HQ:
-* Megan Ansdell, HWO-GOMAP Program Scientist
-* Julie Crooke, HWO-GOMAP Program Executive
-* Joshua Pepper, HWO-GOMAP Deputy Program Scientist
+* Megan Ansdell, HWO Program Scientist
+* Julie Crooke, HWO Program Executive
+* Joshua Pepper, HWO Deputy Program Scientist
 
 START Co-Chairs:
-* Courtney Dressing
-* John O'Meara
+* Courtney Dressing, UC Berkeley
+* John O'Meara, Keck Observatory
 
 TAG Co-Chairs:
 * Aki Roberge, GSFC
