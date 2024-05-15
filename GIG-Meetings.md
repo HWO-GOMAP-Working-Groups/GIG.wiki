@@ -1,4 +1,4 @@
-This is a running record of meeting agendas and notes for the GIG.
+This is a running record of meeting topics discussed at GIG meetings.
 
 ## May 14-15, 2024 (Wednesday)
 F2F meeting at GSFC to plan for HWO June F2F meeting.
