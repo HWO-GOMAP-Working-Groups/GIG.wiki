@@ -1,56 +1,37 @@
 This is a running record of meeting agendas and notes for the GIG.
 
-## May 18, 2024 (Friday)
+## May 14-15, 2024 (Wednesday)
+F2F meeting at GSFC to plan for HWO June F2F meeting.
 
-## May 16, 2024 (Wednesday)
+## May 10, 2024 (Friday)
+Quick tag-up to plan for next week's GIG F2F and START-TAG virtual meeting.
 
-## May 11, 2024 (Friday)
+## May 1, 2024 (Wednesday)
+Planning for GIG F2F and HWO June F2F.
 
-## May 9, 2024 (Wednesday)
+## April 26, 2024 (Friday)
+Planning for next week's START-TAG virtual meeting and HWO June F2F.
 
-## May 4, 2024 (Friday)
+## April 17, 2024 (Wednesday)
+Discussion about START-TAG communication on cross-cutting topics that affect both science and engineering, review of F2F feedback survey, HWO June F2F planning.
 
-## May 2, 2024 (Wednesday)
+## April 12, 2024 (Friday)
+HWO June F2F planning, SCDD Big Board discussion.
 
-## April 27, 2024 (Friday)
+## April 3, 2024 (Wednesday)
+HWO June F2F planning, discussion on topics for next series of START-TAG virtual meetings, initial mentorship program planning.
 
-## April 25, 2024 (Wednesday)
+## March 29, 2024 (Friday)
+Planning for next series of START-TAG virtual meetings based on HWO March F2F discussion, Friday update email topics, supporting "emerging leaders" for IDEA/Mentorship WG/SGs.
 
-## April 20, 2024 (Friday)
+## March 8, 2024 (Friday)
+Final HWO March F2F prep.
 
-## April 18, 2024 (Wednesday)
+## March 1, 2024 (Friday)
+Finalizing WG/SG Co-Chairs, setting up mailing lists for WG/SGs, HWO March F2F prep, agenda setting for next week's START-TAG virtual meeting.
 
-## April 13, 2024 (Friday)
-
-## April 11, 2024 (Wednesday)
-
-## April 6, 2024 (Friday)
-
-## April 4, 2024 (Wednesday)
-
-## March 30, 2024 (Friday)
-
-## March 28, 2024 (Wednesday)
-
-## March 23, 2024 (Friday)
-
-## March 21, 2024 (Wednesday)
-
-## March 16, 2024 (Friday)
-
-## March 14, 2024 (Wednesday)
-
-## March 9, 2024 (Friday)
-
-## March 7, 2024 (Wednesday)
-
-## March 2, 2024 (Friday)
-
-## February 29, 2024 (Wednesday)
-
-## February 23, 2024 (Friday)
-
-## February 21, 2024 (Wednesday)
+## February 21, 2024 (Friday)
+Google Drive organization & communication, SCDD "homework" for START/TAG, D.19 solicitation clarification discussion.
 
 ## February 16, 2024 (Friday)
 Follow-up on pending WG/SG Co-Chair positions, March F2F planning, WG/SG Welcome Packet Development
