@@ -1,5 +1,8 @@
 This is a running record of meeting topics discussed at GIG meetings.
 
+## May 24, 2024 (Friday)
+Deciding on Fall F2F dates, breakout sessions for June F2F, agenda for next week's START-TAG virtual meeting
+
 ## May 14-15, 2024 (Wednesday)
 F2F meeting at GSFC to plan for HWO June F2F meeting.
 
