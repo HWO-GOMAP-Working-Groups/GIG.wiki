@@ -1,7 +1,13 @@
 This is a running record of meeting topics discussed at GIG meetings.
 
+## June 12, 2024 (Wednesday)
+General planning for activities over the next year.
+
+## June 7 , 2024 (Friday)
+Planning for next week's START-TAG virtual meeting and upcoming SPIE conference, discussion on email to HWO community on reminders/clarifications regarding Project Office transition.
+
 ## May 24, 2024 (Friday)
-Deciding on Fall F2F dates, breakout sessions for June F2F, agenda for next week's START-TAG virtual meeting
+Deciding on Fall F2F dates, breakout sessions for June F2F, agenda for next week's START-TAG virtual meeting.
 
 ## May 14-15, 2024 (Wednesday)
 F2F meeting at GSFC to plan for HWO June F2F meeting.
