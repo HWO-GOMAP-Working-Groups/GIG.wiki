@@ -1,5 +1,17 @@
 This is a running record of meeting topics discussed at GIG meetings.
 
+## July 24, 2024 (Wednesday)
+Planning for Project Office start/transition and AAS session proposals.
+
+## July 19, 2024 (Friday)
+Planning for Project Office start, next week's START-TAG virtual meeting, and October F2F. Discussion of COIs with upcoming industry solicitations for WG members.
+
+## July 10, 2024 (Wednesday)
+Debrief of START-TAG virtual meeting, planning for SCDD next steps, planning for next START-TAG virtual meeting
+
+## June 26, 2024 (Friday)
+Planning for Project Office start, next week's START-TAG virtual meeting, and October F2F. Discussion of COIs with upcoming industry solicitations for WG members.
+
 ## June 12, 2024 (Wednesday)
 General planning for activities over the next year.
 
