@@ -1,4 +1,7 @@
-This is a running record of meeting topics discussed at GIG meetings.
+This is a running record of meeting topics discussed at HWO Leadership meetings.
+
+## August 6, 2024 (Tuesday)
+Note: as of August 1, 2024, the GIG transitioned to the HWO Leadership Team consisting of the newly formed HWO Technology Maturation Project Office at GSFC and the NASA HQ HWO Team.
 
 ## July 24, 2024 (Wednesday)
 Planning for Project Office start/transition and AAS session proposals.
