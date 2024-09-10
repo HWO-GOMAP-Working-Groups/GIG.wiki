@@ -1,4 +1,4 @@
-# Welcome to the GIG Wiki
+# Welcome to the HWO Leadership Team Wiki
 
 ## Team
 
@@ -7,14 +7,13 @@ NASA HQ:
 * Julie Crooke, HWO Program Executive
 * Joshua Pepper, HWO Deputy Program Scientist
 
-START Co-Chairs:
-* Courtney Dressing, UC Berkeley
-* John O'Meara, Keck Observatory
-
-TAG Co-Chairs:
-* Aki Roberge, GSFC
-* John Ziemer, JPL
+HWO Technology Maturation Project Office
 * Lee Feinberg, GSFC
+* Giada Arney, GSFC
+* Aki Roberge, GSFC
+* Scott Smith, GSFC
+* Mike Menzel, GSFC
+* John Ziemer, JPL
 * Bertrand Mennesson, JPL
 
 
@@ -22,5 +21,5 @@ TAG Co-Chairs:
 
 Past and upcoming meetings for all HWO WG/SGs are posted to the [HWO-GOMAP Public Calendar](https://calendar.google.com/calendar/u/0?cid=Y19jZTRjNzA4ZmFkNjYyYWJhMGM4ZWVmODRjZTI2MDZlNDRkNGY0NmE4MzczYWUzMTczOWZjMjhkZTNjZTljMWIxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20). 
 
-Meeting materials for the GIG and START/TAG are posted on the meetings pages linked on the sidebar.
+Meeting materials for the HWO Leadership Team are posted on the meetings pages linked on the sidebar.
 
