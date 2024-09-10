@@ -1,5 +1,17 @@
 This is a running record of meeting topics discussed at HWO Leadership meetings.
 
+## September 9, 2024 (Monday)
+Planning for Oct. F2F meeting, ROSES-2024 HWO systems technology call for industry, upcoming meetings.
+
+## September 3, 2024 (Tuesday)
+Planning for Oct. F2F meeting, next HWO Working Group Co-Chair virtual.
+
+## August 26, 2024 (Monday)
+Planning for upcoming meetings (Oct. F2F, AAS, DPS, AGU)
+
+## August 12, 2024 (Monday)
+Planning for next HWO Working Group Co-Chair virtual to provide updates on Project Office transitions & plans.
+
 ## August 6, 2024 (Tuesday)
 Note: as of August 1, 2024, the GIG transitioned to the HWO Leadership Team consisting of the newly formed HWO Technology Maturation Project Office at GSFC and the NASA HQ HWO Team.
 
